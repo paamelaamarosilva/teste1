@@ -9,10 +9,6 @@ public class Pessoa {
         this.sex = sex;
     }
 
-    public String getNome() {
-        return nome;
-    }
-
     public String getSex() {
         return sex;
     }
