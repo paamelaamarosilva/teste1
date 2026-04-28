@@ -23,7 +23,7 @@ class PessoaServiceTest {
 
         // garante que só tem mulheres
         assertTrue(
-                resultado.stream().allMatch(p -> p.getSexo().equalsIgnoreCase("F"))
+                resultado.stream().allMatch(p -> p.getSex().equalsIgnoreCase("F"))
         );
 
         // garante quantidade correta

@@ -7,7 +7,7 @@ public class PessoaService {
 
     public List<Pessoa> filtrarMulheres(List<Pessoa> pessoas) {
         return pessoas.stream()
-                .filter(p -> p.getSexo().equalsIgnoreCase("F"))
+                .filter(p -> p.getSex().equalsIgnoreCase("F"))
                 .collect(Collectors.toList());
     }
 }

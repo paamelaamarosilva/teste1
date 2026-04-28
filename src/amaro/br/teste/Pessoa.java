@@ -1,24 +1,24 @@
 package amaro.br.teste;
 
 public class Pessoa {
-    private String nome;
-    private String sexo;
+    private final String nome;
+    private final String sex;
 
-    public Pessoa(String nome, String sexo) {
+    public Pessoa(String nome, String sex) {
         this.nome = nome;
-        this.sexo = sexo;
+        this.sex = sex;
     }
 
     public String getNome() {
         return nome;
     }
 
-    public String getSexo() {
-        return sexo;
+    public String getSex() {
+        return sex;
     }
 
     @Override
     public String toString() {
-        return nome + " - " + sexo;
+        return nome + " - " + sex;
     }
 }
